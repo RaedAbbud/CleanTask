@@ -1,2 +1,0 @@
-# CleanTask
-AI App
